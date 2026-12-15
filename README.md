@@ -18,9 +18,6 @@ Economics undergraduate (Statistics second major) at the National University of 
 - **[S$NEER Policy-Band Tracker](https://github.com/HuwaWei/sgd-neer-policy-tracker)**
   Reconstructs MAS's S$NEER basket from MAS data, estimates the policy band from MAS's wording, and tracks daily where the S$NEER sits in it, with SORA and CIP links and a January 2027 MAS preview.
 
-- **[SGD Fixed Income Model Portfolio](https://github.com/HuwaWei/sgd-fixed-income-portfolio)**
-  Model portfolio vs an SGS benchmark: duration, curve and credit positioning, key-rate risk, ex-ante tracking error and scenario return attribution.
-
 ## Skills
 
 Python · R · Excel · SQL · Power BI · Tableau · Bloomberg (BMC) · LSEG Workspace
