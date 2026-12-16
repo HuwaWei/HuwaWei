@@ -1,23 +1,23 @@
 # Huwa Jia Wei
 
-Economics undergraduate (Statistics second major) at the National University of Singapore, focused on fixed income, rates and bank treasury.
+I study Economics at the National University of Singapore, with a second major in Statistics. My research looks at how Singapore’s exchange rate policy affects markets and how banks manage interest rate risk.
 
-## Rates, FX and Fixed Income
+## Rates and FX
 
-- **[SGD vs MYR Rates: Relative-Value Research around BNM Meetings](https://github.com/HuwaWei/sgs-mgs-rates-monitor)**
-  MGS 5s10s curve views written and committed before BNM MPC meetings, then marked against the outcome: a Nov 2026 steepener (reached its target) and a Jan 2027 flattener (live). Curve bootstrap, carry and roll, FX-hedged cross-market value, scenario P&L and a 3-year backtest checked for look-ahead, fill timing and costs.
+### [S$NEER Policy-Band Tracker](https://github.com/HuwaWei/sgd-neer-policy-tracker)
 
-- **[S$NEER Policy-Band Tracker](https://github.com/HuwaWei/sgd-neer-policy-tracker)**
-  Estimates a proxy for MAS's S$NEER basket from MAS data, infers the policy band from MAS's wording, and tracks daily where the S$NEER sits in it, with SORA and CIP links and a January 2027 MAS preview.
+**How much room does the Singapore dollar have to appreciate?** I estimated a 14-currency basket and tested how sensitive the answer is to the assumed slope of the policy band. On 8 December 2026, two plausible assumptions put the estimated distance to the ceiling at **0.50% and 1.48%**. MAS does not publish the band.
+
+[January MAS preview](https://github.com/HuwaWei/sgd-neer-policy-tracker/blob/main/docs/mas_preview_2027-01.md) · [Daily tracker](https://github.com/HuwaWei/sgd-neer-policy-tracker/blob/main/output/figures/tracker_daily.png) · [Basket methodology](https://github.com/HuwaWei/sgd-neer-policy-tracker/blob/main/docs/basket.md)
 
 ## Bank Treasury and ALM
 
-- **[Bank IRRBB and ALM Model](https://github.com/HuwaWei/bank-irrbb-alm-model)**
-  Interest rate risk in the banking book for an illustrative Singapore bank: repricing gap, NII/EVE under MAS Notice 637 shocks, CASA behaviour and a sized SORA OIS hedge, written as an ALCO memo.
+### [Bank IRRBB and ALM Model](https://github.com/HuwaWei/bank-irrbb-alm-model)
 
-- **[Bank Liquidity and FTP Model](https://github.com/HuwaWei/bank-liquidity-ftp-model)**
-  The liquidity companion to the IRRBB model: MAS LCR and NSFR for the same illustrative bank, a bootstrapped SORA OIS curve and a funds transfer pricing card.
+**Can a swap hedge protect both economic value and earnings?** For an illustrative Singapore bank, I tested six rate shocks and 20 deposit scenarios. A S$6bn receive-fixed SORA swap ladder reduced the largest economic value loss under base deposit assumptions from **14.4% to 5.3% of Tier 1 capital**. A 200 bp cut still left the bank above its earnings risk limit.
 
-## Skills
+[ALCO memo](https://github.com/HuwaWei/bank-irrbb-alm-model/blob/main/report/alco_memo.pdf) · [Hedge alternatives](https://github.com/HuwaWei/bank-irrbb-alm-model/blob/main/outputs/hedge_mix_check.csv) · [Deposit sensitivity](https://github.com/HuwaWei/bank-irrbb-alm-model/blob/main/outputs/behavioural_eve_grid_hedged.csv)
 
-Python · R · Excel · SQL · Power BI · Tableau · Bloomberg (BMC) · LSEG Workspace
+## Tools
+
+Python · R · Excel · SQL · Power BI · Tableau · Bloomberg · LSEG Workspace
