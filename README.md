@@ -8,7 +8,7 @@ Economics undergraduate (Statistics second major) at the National University of 
   MGS 5s10s curve views written and committed before BNM MPC meetings, then marked against the outcome: a Nov 2026 steepener (reached its target) and a Jan 2027 flattener (live). Curve bootstrap, carry and roll, FX-hedged cross-market value, scenario P&L and a 3-year backtest checked for look-ahead, fill timing and costs.
 
 - **[S$NEER Policy-Band Tracker](https://github.com/HuwaWei/sgd-neer-policy-tracker)**
-  Reconstructs MAS's S$NEER basket from MAS data, estimates the policy band from MAS's wording, and tracks daily where the S$NEER sits in it, with SORA and CIP links and a January 2027 MAS preview.
+  Estimates a proxy for MAS's S$NEER basket from MAS data, infers the policy band from MAS's wording, and tracks daily where the S$NEER sits in it, with SORA and CIP links and a January 2027 MAS preview.
 
 ## Bank Treasury and ALM
 
